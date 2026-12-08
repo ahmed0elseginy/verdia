@@ -46,3 +46,8 @@ dist-ssr
 *.sw?
 
 config.bat
+
+# Local secrets (never committed)
+.env
+.env.*
+!.env.example
